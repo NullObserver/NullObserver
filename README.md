@@ -10,7 +10,7 @@
 
 I build software, interactive experiences, and game systems. I enjoy understanding how technology works under the hood, experimenting with practical solutions, and turning ideas into usable projects.
 
-**Current focus:** real-time virtual worlds, runtime systems, developer tools, and user experience.
+**Current focus:** real-time virtual worlds, runtime systems, desktop applications, developer tools, and user experience.
 
 ## 02 / Technology
 
@@ -18,7 +18,11 @@ I build software, interactive experiences, and game systems. I enjoy understandi
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,js,ts,html,css&amp;theme=dark" alt="C#, C++, JavaScript, TypeScript, HTML and CSS" />
+<img src="https://skillicons.dev/icons?i=rust,cs,cpp,js,ts,html,css&amp;theme=dark" alt="Rust, C#, C++, JavaScript, TypeScript, HTML and CSS" />
+
+**Desktop application frameworks**
+
+<img src="https://skillicons.dev/icons?i=tauri,electron&amp;theme=dark" alt="Tauri and Electron" />
 
 **Engines & creative tools**
 
@@ -55,7 +59,7 @@ An experimental social virtual world centered on creativity, identity, and human
 | Area | Exploration |
 | :--- | :--- |
 | **Game systems** | Runtime architecture, world simulation, character systems |
-| **Software engineering** | Modular design, debugging, performance |
+| **Software engineering** | Desktop applications, modular design, debugging, performance |
 | **Creator tools** | Customization workflows and accessible interfaces |
 | **Technical research** | Understanding systems through practical experimentation |
 
