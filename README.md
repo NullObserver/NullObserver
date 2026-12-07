@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3500&amp;pause=1800&amp;color=16869A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Desktop+applications+%26+developer+tools;Real-time+worlds+%26+game+systems;Architecture+%2F+Interoperability+%2F+Performance" alt="Desktop applications, real-time worlds, architecture and performance" />
 
-[Current work](#current-work) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Approach](#approach)
+[Current work](#current-work) · [Selected projects](#selected-projects) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Approach](#approach)
 
 </div>
 
@@ -14,9 +14,11 @@
 
 I'm a self-taught developer with a background in technical support, operations, and online community projects. I build practical software and interactive experiences, with a particular interest in understanding the systems beneath them.
 
-My work connects native and cross-platform applications, game technology, developer tooling, and user experience. I prioritize maintainability, measurable behavior, and tools that solve real problems.
+My work connects native and cross-platform applications, game technology, developer tooling, and user experience. I am especially interested in software that gives communities and creators more control over their digital experiences. I prioritize maintainability, measurable behavior, and tools that solve real problems.
 
 ## Current work
+
+<img src="./assets/society.svg" width="100%" alt="SOCIETY — experimental social virtual world" />
 
 ### SOCIETY
 
@@ -27,6 +29,19 @@ An experimental platform centered on identity, creativity, and human connection.
 Future exploration includes character customization and creator workflows.
 
 > An active development project, not a released product.
+
+## Selected projects
+
+| Project | What it explores | Stage |
+| :--- | :--- | :--- |
+| **InputPilot** | Windows tray application for switching monitor inputs using DDC/CI, native integration and global hotkeys. Built with Rust, Tauri and React. | Previous implementation / rebuild |
+| **Desktop companion tools** | Community-oriented desktop interfaces, overlays, creator workflows and integrated services. | Prior development |
+| **Network visibility tools** | Local network diagnostics, observability and privacy-conscious interfaces. | Experimental work |
+| **Community game servers** | Multiplayer server administration, scripting, database integration and community operations. | Past experience |
+| **Runtime & graphics research** | Native interoperability, rendering, performance diagnostics and client-server prototypes. | Technical research |
+| **Developer workspace concepts** | Local-first development workflows, project organization and desktop tooling. | Concept exploration |
+
+These are selected areas of development, not a catalog of publicly released products.
 
 ## Engineering focus
 
