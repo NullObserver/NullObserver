@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080b10"/><stop offset="1" stop-color="#14202b"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#4bd9ed" stroke-opacity=".07"/></pattern></defs>
+<rect width="1000" height="260" rx="16" fill="url(#bg)"/><rect width="1000" height="260" rx="16" fill="url(#grid)"/>
+<path d="M40 65V30H75M925 30H960V65M40 195V230H75M925 230H960V195" fill="none" stroke="#4bd9ed" stroke-width="2" opacity=".65"/>
+<g transform="translate(500 65)" fill="none" stroke="#75e5f5" stroke-width="2.5"><path d="M-44 0Q0 -44 44 0Q0 44 -44 0Z"/><circle r="12"/><path d="M-10 15L10 -15"/><circle r="32" stroke-dasharray="30 20" opacity=".35"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle></g>
+<text x="500" y="144" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="9" fill="#f0f6fc" text-anchor="middle">NULLOBSERVER</text>
+<text x="500" y="179" font-family="monospace" font-size="15" letter-spacing="3" fill="#9aa8b7" text-anchor="middle">OBSERVE / UNDERSTAND / CREATE</text>
+<rect x="385" y="207" width="230" height="2" fill="#233746"/><rect x="385" y="207" width="65" height="2" fill="#75e5f5"><animate attributeName="x" values="385;550;385" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
