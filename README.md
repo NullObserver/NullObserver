@@ -4,7 +4,7 @@
 
 # Independent software developer & systems builder
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3500&amp;pause=1800&amp;color=16869A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Desktop+applications+%26+developer+tools;Real-time+worlds+%26+game+systems;Architecture+%2F+Interoperability+%2F+Performance" alt="Desktop applications, real-time worlds, architecture and performance" />
+<img src="./assets/animations/introduction.svg" width="100%" alt="Desktop applications, real-time worlds, architecture and performance" />
 
 [Current work](#current-work) · [Selected projects](#selected-projects) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Approach](#approach)
 
@@ -59,29 +59,21 @@ Past work includes desktop companion tools, hardware-control experiments, commun
 
 Technologies used across projects, prototypes, and technical research.
 
-**Languages & scripting**
+<img src="./assets/technology/stack.svg" width="100%" alt="Technology stack — languages, application frameworks, game and graphics technology, infrastructure and tools" />
 
-<img src="https://skillicons.dev/icons?i=rust,cs,cpp,js,ts,py,powershell&amp;theme=dark&amp;perline=7" alt="Rust, C#, C++, JavaScript, TypeScript, Python and PowerShell" />
+**Languages & scripting**
 
 Rust · C# · C++ · JavaScript · TypeScript · Python · PowerShell
 
 **Application development**
 
-<img src="https://skillicons.dev/icons?i=tauri,electron,react,dotnet,html,css&amp;theme=dark" alt="Tauri, Electron, React, .NET, HTML and CSS" />
-
 Tauri · Electron · React · .NET · HTML · CSS
 
 **Game & graphics technology**
 
-<img src="https://skillicons.dev/icons?i=unity,blender&amp;theme=dark" alt="Unity and Blender" />
-
 Unity · Blender · FiveM · DirectX 12 · ImGui · 3ds Max
 
 **Infrastructure & tooling**
-
-<img src="https://skillicons.dev/icons?i=windows,linux,docker,mysql,git,github&amp;theme=dark" alt="Windows, Linux, Docker, MySQL, Git and GitHub" />
-
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,cmake,githubactions&amp;theme=dark" alt="Visual Studio, VS Code, CMake and GitHub Actions" />
 
 Windows Server · TCP/IP · Cargo · MSVC · automated testing
 
@@ -97,9 +89,7 @@ I favor small, verifiable milestones over unbounded feature lists, and privacy-r
 
 <div align="center">
 
-**NØ — NullObserver**
-
-*Observe. Understand. Create.*
+<img src="./assets/branding/signature.svg" width="100%" alt="NØ — NullObserver. Observe. Understand. Create." />
 
 [Explore my repositories](https://github.com/NullObserver?tab=repositories)
 
