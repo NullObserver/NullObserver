@@ -6,7 +6,7 @@
 
 <img src="./assets/animations/introduction.svg" width="100%" alt="Desktop applications, real-time worlds, architecture and performance" />
 
-[Current work](#current-work) · [Selected projects](#selected-projects) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Approach](#approach)
+[Current work](#current-work) · [Selected projects](#selected-projects) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Activity](#activity) · [Approach](#approach)
 
 </div>
 
@@ -31,6 +31,8 @@ Future exploration includes character customization and creator workflows.
 > An active development project, not a released product.
 
 ## Selected projects
+
+<img src="./assets/projects/selected.svg" width="100%" alt="InputPilot, community systems and runtime research" />
 
 | Project | What it explores | Stage |
 | :--- | :--- | :--- |
@@ -76,6 +78,12 @@ Unity · Blender · FiveM · DirectX 12 · ImGui · 3ds Max
 **Infrastructure & tooling**
 
 Windows Server · TCP/IP · Cargo · MSVC · automated testing
+
+## Activity
+
+<img src="./assets/activity/contributions.svg" width="100%" alt="GitHub contribution calendar and public activity metrics" />
+
+[View GitHub activity](https://github.com/NullObserver) · [Refresh workflow](https://github.com/NullObserver/NullObserver/actions/workflows/profile-activity.yml)
 
 ## Approach
 
