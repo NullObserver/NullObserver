@@ -2,93 +2,90 @@
 
 <img src="./assets/header.svg" width="100%" alt="NullObserver — Observe. Understand. Create." />
 
-[![Independent developer — Software, game systems and virtual worlds](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1200&color=39BCD2&center=true&vCenter=true&width=620&lines=Independent+Software+Developer+%26+Systems+Builder;Building+interactive+digital+experiences;Exploring+systems%2C+engines+%26+architecture)](https://github.com/NullObserver)
+# Independent software developer & systems builder
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=3500&amp;pause=1800&amp;color=16869A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Desktop+applications+%26+developer+tools;Real-time+worlds+%26+game+systems;Architecture+%2F+Interoperability+%2F+Performance" alt="Desktop applications, real-time worlds, architecture and performance" />
+
+[Current work](#current-work) · [Engineering focus](#engineering-focus) · [Technology](#technology) · [Approach](#approach)
 
 </div>
 
-## 01 / About
+## About
 
-I'm an independent developer with a builder's mindset and a background in technical support, operations, and community projects. I explore how systems work under the hood and turn that understanding into practical software, interactive experiences, and tools for creators.
+I'm a self-taught developer with a background in technical support, operations, and online community projects. I build practical software and interactive experiences, with a particular interest in understanding the systems beneath them.
 
-**Current focus:** real-time virtual worlds, native and cross-platform desktop applications, runtime architecture, and creator ecosystems.
+My work connects native and cross-platform applications, game technology, developer tooling, and user experience. I prioritize maintainability, measurable behavior, and tools that solve real problems.
 
-## 02 / Technology
-
-<div align="center">
-
-**Programming & scripting**
-
-<img src="https://skillicons.dev/icons?i=rust,cs,cpp,js,ts,py,powershell&amp;theme=dark" alt="Rust, C#, C++, JavaScript, TypeScript, Python scripting, PowerShell" />
-
-**Web & desktop applications**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tauri,electron,dotnet&amp;theme=dark" alt="HTML, CSS, React, Tauri, Electron, .NET" />
-
-**Game development & creative tools**
-
-<img src="https://skillicons.dev/icons?i=unity,blender&amp;theme=dark" alt="Unity and Blender" />
-
-<sub>Also explored: FiveM, DirectX 12, ImGui and 3ds Max</sub>
-
-**Infrastructure & data**
-
-<img src="https://skillicons.dev/icons?i=windows,linux,docker,mysql,githubactions&amp;theme=dark" alt="Windows, Linux, Docker, MySQL, GitHub Actions" />
-
-<sub>Windows Server · TCP/IP · client-server protocols · remote administration</sub>
-
-**Developer tooling**
-
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,cmake&amp;theme=dark" alt="Visual Studio, VS Code, Git, GitHub, CMake" />
-
-<sub>Cargo · MSVC · debugging · automated testing</sub>
-
-</div>
-
-## 03 / Current development
-
-<table>
-<tr>
-<td width="100%">
+## Current work
 
 ### SOCIETY
 
-An experimental social virtual world centered on creativity, identity, and human connection.
+**Social virtual world · Unity / C# · In development**
 
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-183945?style=flat-square&labelColor=101820)
-![Unity](https://img.shields.io/badge/ENGINE-UNITY-202832?style=flat-square&logo=unity&logoColor=white)
-![CSharp](https://img.shields.io/badge/LANGUAGE-C%23-202832?style=flat-square&logo=dotnet&logoColor=white)
+An experimental platform centered on identity, creativity, and human connection. The current development focus is the world foundation: real-time environments, atmospheric rendering, and runtime architecture.
 
-**Focus areas:** world foundations, real-time environments, and interactive systems.
+Future exploration includes character customization and creator workflows.
 
-</td>
-</tr>
-</table>
+> An active development project, not a released product.
 
-## 04 / Engineering interests
+## Engineering focus
 
-| Area | Exploration |
+| Domain | Areas of work and exploration |
 | :--- | :--- |
-| **Desktop software** | Native integrations, cross-platform applications, overlays, developer tools |
-| **Game engineering** | Runtime architecture, virtual worlds, character customization, multiplayer systems |
-| **Graphics & performance** | Rendering pipelines, shaders, diagnostics, performance analysis |
-| **Systems & infrastructure** | Client-server protocols, lifecycle management, cross-platform builds |
-| **Creator ecosystems** | Community platforms, customization workflows, user-generated content |
-| **Technical research** | Debugging, interoperability, documented experimentation |
+| Desktop applications | Cross-platform interfaces, native integration, overlays, developer tools |
+| Game engineering | Real-time environments, runtime systems, character architecture |
+| Systems engineering | Native code, client-server protocols, interoperability, lifecycle management |
+| Graphics & performance | Rendering, shaders, profiling, diagnostics |
+| Creator ecosystems | Customization tools, community platforms, user-generated content |
 
-My projects span desktop companion applications, hardware-control tools, community game servers, and experimental runtime frameworks. I value practical testing, clear documentation, and privacy-respecting design.
+Past work includes desktop companion tools, hardware-control experiments, community game servers, and runtime prototypes. These projects inform my current approach to architecture and user-facing software.
 
-## 05 / Philosophy
+## Technology
 
-> Build with purpose. Keep systems understandable. Test assumptions. Respect user privacy.
+Technologies used across projects, prototypes, and technical research.
 
-<div align="center">
+**Languages & scripting**
+
+<img src="https://skillicons.dev/icons?i=rust,cs,cpp,js,ts,py,powershell&amp;theme=dark&amp;perline=7" alt="Rust, C#, C++, JavaScript, TypeScript, Python and PowerShell" />
+
+Rust · C# · C++ · JavaScript · TypeScript · Python · PowerShell
+
+**Application development**
+
+<img src="https://skillicons.dev/icons?i=tauri,electron,react,dotnet,html,css&amp;theme=dark" alt="Tauri, Electron, React, .NET, HTML and CSS" />
+
+Tauri · Electron · React · .NET · HTML · CSS
+
+**Game & graphics technology**
+
+<img src="https://skillicons.dev/icons?i=unity,blender&amp;theme=dark" alt="Unity and Blender" />
+
+Unity · Blender · FiveM · DirectX 12 · ImGui · 3ds Max
+
+**Infrastructure & tooling**
+
+<img src="https://skillicons.dev/icons?i=windows,linux,docker,mysql,git,github&amp;theme=dark" alt="Windows, Linux, Docker, MySQL, Git and GitHub" />
+
+<img src="https://skillicons.dev/icons?i=visualstudio,vscode,cmake,githubactions&amp;theme=dark" alt="Visual Studio, VS Code, CMake and GitHub Actions" />
+
+Windows Server · TCP/IP · Cargo · MSVC · automated testing
+
+## Approach
+
+- **Observe:** establish the problem, inspect behavior, and identify constraints.
+- **Understand:** evaluate architecture, validate assumptions, and document findings.
+- **Create:** implement focused solutions, test them, and refine the user experience.
+
+I favor small, verifiable milestones over unbounded feature lists, and privacy-respecting design over unnecessary data collection.
 
 ---
 
+<div align="center">
+
 **NØ — NullObserver**
 
-*Observe the system. Understand its design. Create something better.*
+*Observe. Understand. Create.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-NullObserver-101820?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullObserver)
+[Explore my repositories](https://github.com/NullObserver?tab=repositories)
 
 </div>
